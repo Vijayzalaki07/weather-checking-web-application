@@ -1,4 +1,4 @@
-I made mimi project in our college using HTML CSS and JS for checking current and past weather information it might help for check humidity of that area 
+weather checking web application using HTML CSS and JS for checking current and past weather information it might help for check humidity of that area 
 <!DOCTYPE html>
 <html lang="en">
 <head>
